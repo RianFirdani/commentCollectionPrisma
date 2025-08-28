@@ -1,5 +1,6 @@
 import Link from "next/link"
 import SearchInput from "./SearchInput"
+import ActionAuth from "./ActionAuth"
 
 const NavBar = ()=>{
     return(
@@ -9,7 +10,7 @@ const NavBar = ()=>{
                 <h1 className="text-2xl">Ame Anime List</h1>
             </Link>
             <SearchInput/>
-           
+            <ActionAuth/>
         </div>
     )
 }
